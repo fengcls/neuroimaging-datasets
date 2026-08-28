@@ -1,6 +1,8 @@
+
+
 # Neuroimaging-datasets [keep updating]
 A collection of (semi-)open neuroimaging datasets for large-scale machine learning research.
-The dataset sorted by different conditions can be found in the other file [sorted-by-conditions.md](sorted-by-conditions.md).
+The datasets sorted by different conditions can be found in the other file [sorted-by-conditions.md](sorted-by-conditions.md).
 
 ### Datasets list:
 - [LONI](https://ida.loni.usc.edu)
